@@ -11,4 +11,9 @@ Java-focused DSA practice
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/bhushank45/Java-DSA/tree/master/0283-move-zeroes) |
+| [0344-reverse-string](https://github.com/bhushank45/Java-DSA/tree/master/0344-reverse-string) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/bhushank45/Java-DSA/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
